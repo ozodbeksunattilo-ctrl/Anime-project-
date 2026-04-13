@@ -1,0 +1,212 @@
+* {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  box-sizing: border-box;
+  text-decoration: none;
+  color: inherit;
+}
+body {
+  background: #101220;
+}
+
+.container {
+  max-width: 1380px;
+  margin: 0 auto;
+}
+header {
+  background: #0c0e1866;
+  padding: 20px 0px;
+  backdrop-filter: blur(80px);
+  position: fixed;
+  top: 0px;
+  width: 100%;
+  z-index: 1;
+}
+.naruto {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.bitva {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.bitva label {
+  font-family: Poppins;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  color: #ffffff;
+  vertical-align: middle;
+}
+select {
+  font-family: Poppins;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  line-height: 32px;
+  letter-spacing: 0%;
+  text-align: center;
+  border: none;
+  outline: none;
+  background-color: transparent;
+  color: #ffffff;
+  padding: 10px 10px 10px 30px;
+}
+option {
+  background: black;
+  color: white;
+}
+
+button {
+  padding: 10px 66px 10px 66px;
+  border: none;
+  background-color: transparent;
+  color: #ffffff;
+  font-family: Poppins;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  line-height: 32px;
+  letter-spacing: 0%;
+  text-align: right;
+  transition: all 0.1s ease;
+}
+button:hover {
+  box-shadow: 0px 0px 15px 0px #ffffff;
+  background-color: #bfaff2;
+  border-radius: 15px;
+  color: #333333;
+  transform: translateY(-5px);
+}
+button:focus {
+  color: white;
+  background-color: #333333;
+  border-radius: 15px;
+}
+.godjo {
+  width: 325px;
+  background-color: #232028;
+  border-radius: 32px;
+  padding: 59px 16px;
+}
+.gojo {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  position: relative;
+}
+
+section {
+  margin-top: 462px;
+  margin-bottom: 116px;
+}
+.godjo h2 {
+  font-family: Outfit;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 32px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #ffffff;
+}
+
+.godjo p {
+  font-family: Outfit;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #ffffff;
+  margin-top: 10px;
+  width: 293px;
+}
+.godjo img {
+  position: absolute;
+  top: -280px;
+  transition: all 0.2s ease;
+}
+img:hover {
+  transform: translateY(-15px);
+}
+
+.make {
+  background-color: transparent;
+}
+footer {
+  background: #0c0e1866;
+  padding: 20px 40px;
+}
+.foter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.foter h3 {
+  font-family: Poppins;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  color: #ffffff;
+}
+ol {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  li {
+    font-family: Lato;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #ffffff;
+  }
+}
+li:hover {
+  border-bottom: 3px solid whitesmoke;
+  transform: translateY(-5px);
+}
+
+.fa-tiktok {
+  color: white;
+  font-size: 20px;
+}
+.fa-instagram:hover {
+  color: white;
+}
+.instagram {
+  color: white;
+}
+.instagram:hover {
+  color: orange;
+}
+
+.tik-tok:hover {
+  color: aqua;
+}
+
+.inlend:hover {
+  color: cornflowerblue;
+}
+.fa-instagram {
+  color: white;
+  font-size: 20px;
+}
+.fa-linkedin-in {
+  color: white;
+  font-size: 20px;
+}
+.button {
+  align-items: center;
+  display: flex;
+  gap: 24px;
+}
